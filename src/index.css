@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-indigo-brand: #2A0B5C;
+  --color-plum-brand: #3B0A1E;
+  --color-action-red: #E3262E;
+  --color-badge-gold: #F4B400;
+  --color-night-navy: #140826;
+  --color-soft-gray: #F4F4F7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #140826;
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

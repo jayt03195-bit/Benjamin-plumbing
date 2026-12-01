@@ -1,0 +1,6 @@
+{
+  "name": "Benjamin Plumbing and Heating",
+  "description": "Licensed 24/7 plumber in New York. Residential and commercial plumbing, water heaters, drain cleaning, heating, and AC with flat NY pricing. Call 347-542-5279.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
